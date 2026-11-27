@@ -47,6 +47,7 @@ Innovation and Uniqueness:
 - Separate dashboards for farmers and buyers.
 ## Technical Approach
 ## Technical Approach
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d8b45851-cb07-45a3-96a8-375132dd9837" />
 
 ### 1. Technologies to be Used
 
